@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://myaso.equipcngroup.com/sitemap.xml
